@@ -1,0 +1,266 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Website Background */
+body {
+    font-family: Arial, sans-serif;
+    background: radial-gradient(
+        ellipse at top,
+        #102b38,
+        #05080f 60%
+    );
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main Container */
+.unlock-container {
+    width: 100%;
+    max-width: 450px;
+    background: rgba(15, 23, 35, 0.95);
+    border: 1px solid #164653;
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow: 0 0 40px rgba(0, 229, 255, 0.12);
+}
+
+/* Brand */
+.brand {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.brand img {
+    width: 220px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.brand h1 {
+    font-size: 28px;
+    color: #00e5ff;
+    margin-top: 12px;
+}
+
+.brand p {
+    font-size: 12px;
+    color: #94a3b8;
+    margin-top: 10px;
+}
+
+/* Resource Details */
+.resource {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(0, 229, 255, 0.1);
+    color: #00e5ff;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.resource h2 {
+    font-size: 24px;
+    margin: 16px 0 10px;
+}
+
+.resource p {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Progress Bar */
+.progress-section {
+    margin-bottom: 25px;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #b4c3d5;
+    margin-bottom: 10px;
+}
+
+.progress-track {
+    height: 8px;
+    background: #263243;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #00bfff, #00ffb3);
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+/* Social Media Buttons */
+.social-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px;
+    margin-bottom: 14px;
+    border-radius: 12px;
+    border: 1px solid transparent;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* YouTube */
+.youtube {
+    background: rgba(255, 0, 0, 0.12);
+    border-color: #802020;
+}
+
+.youtube:hover {
+    background: rgba(255, 0, 0, 0.25);
+    box-shadow: 0 0 18px rgba(255, 0, 0, 0.2);
+}
+
+/* Telegram */
+.telegram {
+    background: rgba(0, 136, 204, 0.12);
+    border-color: #185d80;
+}
+
+.telegram:hover {
+    background: rgba(0, 136, 204, 0.25);
+    box-shadow: 0 0 18px rgba(0, 136, 204, 0.2);
+}
+
+/* Button Effects */
+.social-btn:hover {
+    transform: translateY(-3px);
+}
+
+.social-btn:active {
+    transform: scale(0.98);
+}
+
+.icon {
+    font-size: 22px;
+}
+
+/* Completed Status */
+.social-btn.completed {
+    background: rgba(0, 255, 150, 0.1);
+    border-color: #00d68f;
+    color: #00ffb3;
+}
+
+/* Download Button */
+.unlock-btn {
+    width: 100%;
+    padding: 18px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #00e5ff, #00ffb3);
+    color: #031017;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.unlock-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(0, 229, 255, 0.4);
+}
+
+/* Keyboard Accessibility */
+button:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 4px;
+}
+
+/* Notice */
+.notice {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 11px;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+/* Footer */
+footer {
+    border-top: 1px solid #263243;
+    text-align: center;
+    margin-top: 25px;
+    padding-top: 20px;
+    color: #94a3b8;
+    font-size: 11px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 480px) {
+    .unlock-container {
+        padding: 22px;
+        border-radius: 18px;
+    }
+
+    .brand img {
+        width: 180px;
+    }
+
+    .resource h2 {
+        font-size: 21px;
+    }
+
+    .social-btn {
+        padding: 15px;
+        font-size: 13px;
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}
+[hidden] {
+    display: none !important;
+}
+/* Locked Download Button */
+.unlock-btn:disabled {
+    background: #263243;
+    color: #8493a5;
+    cursor: not-allowed;
+    opacity: 0.7;
+    box-shadow: none;
+    transform: none;
+}
+
+/* Unlocked Download Button */
+.unlock-btn:not(:disabled) {
+    background: linear-gradient(135deg, #00e5ff, #00ffb3);
+    color: #031017;
+    cursor: pointer;
+    opacity: 1;
+}
